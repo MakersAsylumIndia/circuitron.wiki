@@ -1,0 +1,3 @@
+Our project is called the _**TT-rex**_, born from our mutual obsession with dinosaurs and all things sports! The idea originated as a t-shirt launcher, but since that already existed, we decided to improvise by putting our heads together (virtually) and focusing on a problem all three of us had experienced—while still keeping the base idea intact. 
+
+Have you ever wanted to practice for a competition or simply just enjoy a sport, but all your friends were too busy to play? That’s where the _**TT-rex**_ comes in! It’s an automatic table tennis ball launcher that helps you practice serves, with abstract functionality designed to be simple and easy for anyone to use.
