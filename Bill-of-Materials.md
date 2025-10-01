@@ -1,38 +1,37 @@
-_**# BOM**_
+# **BOM**
 
-**Table Tennis Balls**
+**1. Table Tennis Balls**  
 
-**Motor driver 2x  **
+**2. Motor driver (2x)**  
 
-**RS775 2X  **
+**3. RS775 (2x)**  
 
-**Esp 32(3x) **
+**4. ESP32 (3x)**  
 
-**Jumper Wires **
+**5. Jumper Wires**  
 
-**Leds  **
+**6. LEDs**  
 
-**Spst switch(1X)  **
+**7. SPST Switch (1x)**  
 
-**Medium sized breadboard   **
+**8. Medium sized Breadboard**  
 
-**Pipe/Tube(kept slanted)  **
+**9. Pipe/Tube (kept slanted)**  
 
-**Wood **
+**10. Wood**  
 
-**Server Wheel ( To be designed on your own )**
+**11. Server Wheel (To be designed on your own)**  
 
-**12 Volt Power Adapter (3amp) **
+**12. 12V Power Adapter (3A)**  
 
-**Servo Motor MG995  **
+**13. Servo Motor MG995**  
 
-**DC Jack   **
+**14. DC Jack**  
 
-**heat shrink tube 4mm**
+**15. Heat Shrink Tube (4mm)**  
 
-**Push Buttons  **
+**16. Push Buttons**  
 
-**heat shrink tube 3mm **
+**17. Heat Shrink Tube (3mm)**  
 
-**heat shrink tube 2mm**
-
+**18. Heat Shrink Tube (2mm)**
