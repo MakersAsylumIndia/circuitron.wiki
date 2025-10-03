@@ -1,7 +1,7 @@
 # _**Day 4**_
 
-Today we continued to develop the prototyping of our TTrex. We were working in groups and progress was good. Initially we tested the RS775 motors with the 15S motor driver. However, one of the RS775 motors did not cooperate. As we did not have an additional RS775 motor (which can handle up to 12,000 RPM) we had to switch to Johnson DC Motors (which can only handle up to 300 RPM). Consequently, we made significant modifications to the TTrex project design to maintain a satisfactory ball speed.
+Today, we dove even deeper into the prototyping of our project the TT-rex! We were working with components in groups testing them with their respective power source. Next, we tested the RS775 motors with the 15S motor driver. But through unforeseen circumstances, one of the RS775 motors didn’t cooperate and turned out to be a faulty piece. Since we didn’t have an extra RS775 motor (which can handle up to 12,000 RPM), we had to switch to Johnson DC Motors (which can only handle up to 300 RPM). So, we had to make some important tweaks to the TTrex's design to keep the ball launching with good speed and torque. 
 
-Following lunch a design engineer joined us and shared several innovative design concepts. After an hour of brainstorming we developed a compelling idea. We commenced working on the design and also updated the schematic as the motors and ports had changed.
+After lunch, a product design engineer joined us and shared some bewildering yet amazing design ideas! After brainstorming for about an hour, we finally came up with a structure which would satisfy all the gray areas of the model. We started working on the design and also updated the schematic (since the motors and ports had changed).
 
-The day was challenging and we encountered several unforeseen issues.
+All in all, it was a challenging day posing many more complications to tackle further, and towards the the end, we had to embrace and succumb to Murphy’s Law (anything that can go wrong will go wrong)!
